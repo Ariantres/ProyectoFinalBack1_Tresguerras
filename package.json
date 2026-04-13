@@ -1,0 +1,21 @@
+{
+  "name": "entrega1",
+  "version": "1.0.0",
+  "description": "Primera entrega API",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "express-handlebars": "^8.0.3",
+    "mongoose": "^9.4.1",
+    "mongoose-paginate-v2": "^1.9.4",
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Producto prueba",
+    "description": "Descripcion",
+    "code": "ABC123",
+    "price": 100,
+    "status": true,
+    "stock": 10,
+    "category": "General",
+    "thumbnails": []
+  },
+  {
+    "id": 2,
+    "title": "PlayStation 5",
+    "price": 10000000
+  },
+  {
+    "id": 3,
+    "title": "Xbox",
+    "price": 1234
+  }
+]
